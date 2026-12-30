@@ -112,6 +112,7 @@ h3{ font-size: 1.5rem; font-weight: 700; line-height: 1.2; }
     height: calc(var(--alto-menu) - 2px);
 }
 .marca{ position: relative; text-decoration: none; }
+.marca img{ display: block; width: auto; height: calc(var(--alto-menu) - 12px); }
 .marca::after{ left: calc(100% + 12px); width: 20px; height: 20px; transform: translate(8px, -50%) scaleX(-1); }
 .marca:hover::after, .marca:focus-visible::after{ opacity: 1; transform: translate(0, -50%) scaleX(-1); }
 .menu-ancho ul{ display: flex; gap: 12px; list-style: none; }
@@ -570,6 +571,7 @@ html:has(.cajon.abierto){ overflow: hidden; }
 
 /* ---------- Pie ---------- */
 .pie{ padding: 40px 0; background: var(--consola-honda); color: var(--tinta-suave); font-size: 0.95rem; }
+.pie-logo{ width: auto; height: 150px; }
 .pie .ancho{ display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px; }
 
 /* ---------- Barra fija ---------- */

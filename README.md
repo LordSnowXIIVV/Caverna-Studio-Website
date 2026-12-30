@@ -1,6 +1,6 @@
 # Caverna Studio
 
-**Versión 2.0** · diciembre de 2026 · [ver cambios](#versiones)
+**Versión 2.0.1** · diciembre de 2026 · [ver cambios](#versiones)
 
 Sitio web de **Caverna Studio**, estudio de grabación y sala de ensayo en El Bosque, Santiago de Chile. Presenta la sala, los equipos y al ingeniero a cargo, y permite pedir una hora por WhatsApp.
 
@@ -40,13 +40,14 @@ HTML, CSS y JavaScript puros, sin frameworks ni proceso de build. Tipografías d
 index.html   página
 css/         paleta.css (colores) y styles.css
 js/          config.js (datos), contenido.js, menu.js, whatsapp.js, bienvenida.js, titulo.js, pistas.js, galeria.js, bandas.js, desplazamiento.js, texto.js
-img/         fotos de las bandas y del ingeniero, e ilustraciones referenciales
+img/         logo, fotos de las bandas y del ingeniero, e ilustraciones referenciales
 Fonts/       28 Days Later, para los nombres de las bandas
 docs/        capturas de este README
 ```
 
 ## Versiones
 
+- **2.0.1** (diciembre de 2026): logo del estudio en el menú y el pie de página.
 - **2.0** (diciembre de 2026): rediseño con paleta naranjo y crema sobre fondo oscuro, bienvenida animada, título de portada que gira, menú y botones nuevos, textos animados, desplazamiento con inercia, sección de bandas y foto del ingeniero.
 - **1.0**: primera versión publicada.
 
