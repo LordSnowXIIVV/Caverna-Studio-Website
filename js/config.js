@@ -38,5 +38,33 @@ const ESTUDIO = {
     { archivo: 'img/referencia-bateria.svg', texto: 'Batería con microfonía de grabación', referencial: true },
     { archivo: 'img/referencia-amplificadores.svg', texto: 'Amplificadores de bajo y guitarra', referencial: true }
   ],
-  FOTO_MAURICIO: ''           // ej: 'img/mauricio.jpg' (vacío: se muestra una ilustración)
+  // Bandas con las que ha trabajado Mauricio. "imagen" es cuadrada: para usar el logo o la foto
+  // real, guárdala en img/ y cambia la ruta. Para sumar otra banda, copia un bloque completo.
+  BANDAS: [
+    {
+      nombre: 'Mala Resaca', imagen: 'img/banda-mala-resaca.webp',
+      enlace: 'https://www.instagram.com/malaresaca/'
+    },
+    {
+      nombre: 'Piggy', imagen: 'img/banda-piggy.webp',
+      enlace: 'https://www.instagram.com/piggy.gore/'
+    },
+    {
+      nombre: 'Incorporeo', imagen: 'img/banda-incorporeo.webp',
+      enlace: 'https://www.instagram.com/incorporeo.band/'
+    },
+    {
+      nombre: 'Ají Shileno', imagen: 'img/banda-aji-shileno.webp',
+      enlace: 'https://www.instagram.com/ajishileno/'
+    },
+    {
+      nombre: 'Zapatillas Social Blues', imagen: 'img/banda-zapatillas-social-blues.webp',
+      enlace: 'https://www.instagram.com/zapatillassocialblues/'
+    },
+    {
+      nombre: 'Sfumato', imagen: 'img/banda-sfumato.webp',
+      enlace: 'https://www.instagram.com/sfumato.banda/'
+    }
+  ],
+  FOTO_MAURICIO: 'img/mauricio-retrato.webp'  // vertical, 4:5 (vacío: se muestra una ilustración)
 };

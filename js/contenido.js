@@ -55,6 +55,18 @@ document.addEventListener('DOMContentLoaded', () => {
     galeria.append(li);
   });
 
+  // La primera foto también abre la página, en el marco que se cierra al bajar
+  const [principal] = E.FOTOS;
+  if (principal?.archivo) {
+    const foto = document.getElementById('escenaFoto');
+    foto.src = principal.archivo;
+    foto.alt = principal.texto;
+    const pie = document.getElementById('escenaTexto');
+    pie.textContent = principal.texto;
+    if (principal.referencial) pie.append(crear('small', '', 'Imagen referencial'));
+    document.getElementById('escena').hidden = false;
+  }
+
   if (E.FOTO_MAURICIO) {
     const img = crear('img');
     img.src = E.FOTO_MAURICIO;
@@ -92,14 +104,4 @@ document.addEventListener('DOMContentLoaded', () => {
     franja.hidden = false;
   }
 
-  // ---------- Menú en celular ----------
-  const btnMenu = document.getElementById('btnMenu');
-  const menu = document.getElementById('menu');
-  const abrirMenu = (abierto) => {
-    menu.classList.toggle('abierto', abierto);
-    btnMenu.setAttribute('aria-expanded', abierto);
-  };
-  btnMenu.addEventListener('click', () => abrirMenu(!menu.classList.contains('abierto')));
-  menu.addEventListener('click', (e) => { if (e.target.closest('a')) abrirMenu(false); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') abrirMenu(false); });
 });

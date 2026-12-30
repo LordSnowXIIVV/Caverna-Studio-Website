@@ -1,18 +1,20 @@
-/* Colores del estudio: gris azulado de consola, cinta de rotular y rojo de grabación.
+/* Colores del estudio: amplificador a tubos. Tolex naranja, tela crema y fondo oscuro.
    Para cambiar la identidad basta con editar este archivo. */
 :root{
-    --consola: #2b3a44;        /* portada y zonas oscuras */
-    --consola-honda: #1e2a32;  /* menú y pie */
-    --panel: #e6eaeb;          /* fondo general */
-    --panel-claro: #f6f8f8;    /* superficies */
-    --linea: #b9c3c7;
-    --tinta: #1b262d;
-    --tinta-suave: #4b5b65;
-    --cinta: #f2ecd2;          /* cinta de papel */
-    --rec: #c5311b;            /* botones y grabación */
-    --rec-hondo: #9f2412;
-    --pista-1: #8fb8cc;
-    --pista-2: #dba648;
-    --pista-3: #9dbb98;
-    --pista-4: #f0735c;
+    --consola: #1f1713;        /* portada y zonas oscuras */
+    --consola-honda: #120d0a;  /* menú, pie y campos */
+    --panel: #18110e;          /* fondo general */
+    --panel-claro: #261c17;    /* superficies */
+    --linea: #4d3d32;
+    --borde-campo: #8f7a66;    /* borde de los campos del formulario */
+    --tinta: #f6e9cd;          /* texto: crema */
+    --tinta-suave: #cdbb9c;
+    --cinta: #f2e4c4;          /* cinta de papel y superficies crema */
+    --tinta-oscura: #1a100a;   /* texto sobre naranja o crema */
+    --naranja: #f36c1c;        /* botones y grabación */
+    --naranja-claro: #ff8a42;
+    --pista-1: #f2dfb4;
+    --pista-2: #e5a54b;
+    --pista-3: #b98050;
+    --pista-4: #ff7424;
 }
