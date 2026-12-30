@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (E.FOTO_MAURICIO) {
     const img = crear('img');
     img.src = E.FOTO_MAURICIO;
-    img.alt = 'Mauricio Navarro';
+    img.alt = 'Mauricio Navarrete';
     document.getElementById('retrato').replaceChildren(img);
   }
 

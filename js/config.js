@@ -22,7 +22,7 @@ const ESTUDIO = {
 
   // Equipos de la sala (ficha técnica por completar con marcas y modelos)
   EQUIPOS: [
-    { grupo: 'Batería', detalle: 'Shellpack. Consulta por WhatsApp si debes traer caja, platos o pedal.' },
+    { grupo: 'Batería', detalle: 'Shellpack con caja, atriles y pedal. Trae tus platos.' },
     { grupo: 'Bajo', detalle: 'Equipo Hartke tipo stack' },
     { grupo: 'Guitarra', detalle: "Fender '65 Twin Reverb, combo a tubos de 85 W\nOrange Crush Pro 120 (CR120C), combo de 120 W" },
     { grupo: 'Voces en ensayo', detalle: 'Consola de 7 a 8 canales y micrófonos para 3 o 4 voces' },
