@@ -1,17 +1,50 @@
-# Caverna Studio: estudio de grabación y sala de ensayo
+# Caverna Studio
 
-Página independiente, basada en la estructura del sitio de Mala Resaca. HTML, CSS y JavaScript puros, sin instalación.
+Sitio web de **Caverna Studio**, estudio de grabación y sala de ensayo en El Bosque, Santiago de Chile. Presenta la sala, los equipos y al ingeniero a cargo, y permite pedir una hora por WhatsApp.
 
-## Antes de publicar
+![Portada de Caverna Studio en escritorio](docs/captura-escritorio.png)
 
-1. Los datos del estudio están en `js/config.js`. Si alguno queda vacío, una franja amarilla lo avisa.
-2. Cuando lleguen las fotos y la ficha técnica, reemplaza ahí las imágenes `img/referencia-*.svg` y el detalle de los equipos.
-3. Los colores están en `css/paleta.css`.
-4. Conecta este repositorio a un proyecto propio de Vercel (sin framework ni comando de build).
+| Instalaciones | Celular |
+|---|---|
+| ![Sección de instalaciones](docs/captura-instalaciones.png) | <img src="docs/captura-celular.png" alt="Portada en celular" width="240"> |
 
-## Cómo funciona WhatsApp
+## Autoría
 
-La página abre WhatsApp con el mensaje escrito y la persona lo envía. Las respuestas automáticas se configuran en la app **WhatsApp Business**, en *Herramientas para la empresa*. La página no revisa disponibilidad: Mauricio confirma cada hora.
+**Jose Snow** · [github.com/LordSnowXIIVV](https://github.com/LordSnowXIIVV)
+
+- **Rol:** diseño y desarrollo web. Definí el objetivo, las secciones y los requerimientos del sitio, a partir de la estructura de mi sitio para [Mala Resaca](https://malaresaca.vercel.app).
+- **Asistencia de IA:** código e ilustraciones desarrollados con [Claude Code](https://claude.com/claude-code), bajo mi dirección.
+
+## Tecnologías
+
+HTML, CSS y JavaScript puros, sin frameworks ni proceso de build. Tipografías de Google Fonts, mapa de Google Maps y enlaces de WhatsApp (`wa.me`).
+
+## Características
+
+- Formulario que valida los datos y arma el mensaje de WhatsApp con vista previa en vivo.
+- Portada con una sesión multipista animada, dibujada en SVG con JavaScript.
+- Todo el contenido editable en un solo archivo, `js/config.js`.
+- Diseño adaptable a celular, y animaciones que respetan la preferencia de movimiento reducido.
+
+## Estructura
+
+```
+index.html   página
+css/         paleta.css (colores) y styles.css
+js/          config.js (datos), contenido.js, whatsapp.js, pistas.js, galeria.js
+img/         ilustraciones referenciales
+docs/        capturas de este README
+```
+
+## Uso
+
+Abre `index.html` en el navegador; no requiere instalación. Los datos, equipos y fotos se cambian en `js/config.js`. Si falta un dato obligatorio, una franja amarilla lo avisa.
+
+Las imágenes `img/referencia-*.svg` son ilustraciones, a la espera de las fotos reales del estudio.
+
+## Mensajes para WhatsApp Business
+
+La página abre WhatsApp con el mensaje escrito y la persona lo envía. Las respuestas automáticas se configuran en la app **WhatsApp Business**, en *Herramientas para la empresa*. La página no revisa disponibilidad: el estudio confirma cada hora.
 
 ### Mensaje de bienvenida
 
